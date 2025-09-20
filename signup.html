@@ -1,0 +1,198 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .form-holder{
+            width: 100vw;
+            height: 100vh;
+             background-image: linear-gradient(to top,rgb(148, 69, 4),rgb(208, 123, 4));
+             display: flex;
+             align-items: center;
+             justify-content: space-evenly;
+            
+
+        }
+        form{
+            height: 700px;
+            width: 500px;
+            background-color: rgba(0, 0, 0, 0.062);
+            border: none;
+            box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.5);
+            border-radius: 20px;
+             display: flex;
+             flex-direction: column;
+            background-color: rgba(255, 255, 255, 0.5);
+            padding-left: 20px;
+ 
+        }
+        .box1{
+            height: 30px;
+            width: 100%;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        } 
+        .box2{
+            height: 30px;
+            width: 100%;
+           
+        }
+        
+        .box3{
+            height: 30px;
+            width: 100%;
+           
+        }
+        .box4{
+            height: 30px;
+            width: 100%;
+            
+        }
+        .box5{
+            height: 30px;
+            width: 100%;
+             
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+        }
+        .box6{
+            height: 30px;
+            width: 100%;
+           
+            display: flex;
+            justify-content: center;
+            align-items:center;
+        }
+        .box7{
+           height: 30px;
+            width: 100%;
+            
+        }
+        .box8{
+            height: 30px;
+            width: 100%;
+           
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box9{
+            height: 30px;
+            width: 100%;
+             
+        }
+        #lap{
+         margin: 5px;
+            width: 90%;
+            margin: 20px;
+            height: 40px;
+        }
+        .box1 h3{
+            
+             
+        }
+        .input{
+            width: 100%;
+            height: 40px;
+            border-radius: 10px;
+         background-color: rgba(255, 255, 255, 0.332);
+        border: 1px solid grey;
+        font-size: large;
+         box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.5);
+        }
+        #rem{
+            width: 10px;
+            height: 10px;
+        }
+         .box51{
+            display: flex;
+         }
+         button{
+            height: 100%;
+            width: 100%;
+            border-radius: 10px;
+            border: none;
+        background-image: linear-gradient(to top,rgb(148, 69, 4),rgb(208, 123, 4));
+        color: aliceblue;
+         box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.5);
+         }
+         button:hover{
+            background-image: linear-gradient(to top,rgb(193, 101, 27),rgb(236, 160, 54));
+            transform: scale(1.05);
+         }
+         #reme{
+            background-color: rgb(117, 114, 115);
+         }
+         a{
+            color: purple;
+         }
+         a:hover{
+            color: red;
+            
+         }
+         
+    </style>
+ </head>
+ <body>
+    <div class="form-holder">
+        <form action="">
+               <div class="box1" id="lap">
+                <h3 style="color: rgb(148, 69, 4);">Welcome back</h3>
+                <h4>Sign in to your account</h4>
+               </div>
+
+               <div class="box2" id="lap">
+                <input type="text" placeholder="   Username" class="input">
+               </div>
+
+               <div class="box3" id="lap">
+                <input type="text" placeholder="   Email adress" class="input">
+               </div>
+
+               <div class="box4" id="lap">
+                <input type="text" placeholder="   Phone number" class="input">
+               </div>
+
+               <div class="box4" id="lap">
+                <input type="text" placeholder="   Password" class="input">
+               </div>
+
+               <div class="box5" id="lap">
+                 <div class="box51">
+                    <input  type="checkbox" name="remember me" id="reme"><h5>Remember me</h5>
+                 </div>
+                 <div class="box52">
+                    <h5 style="color: blue; text-decoration: underline;"> <a href="forgot.html">Forgot password</a></h5>
+                 </div>
+               </div>
+
+               <div class="box6" id="lap">
+               <button><a  href="index.html" style="text-decoration: none;">SUBMIT</a></button>
+               </div>
+
+               <div class="box7" id="lap">
+                <hr>
+               </div>
+
+               <div class="box8" id="lap">
+                <h4 style="align-items: center;">Dont have an account?   <Span style="color: blue;"><a href="signin.html">Sign up</a></Span></h4>
+               </div>
+                
+        </form>
+    </div>
+    
+ </body>
+ </html>
